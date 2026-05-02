@@ -1,0 +1,20 @@
+### List all movies
+GET localhost:8080/movies
+
+### Find movie by id
+GET localhost:8080/movies/1
+
+### Save movie
+POST localhost:8080/movies
+Content-Type: application/json
+
+{
+  "title": "Hello 13",
+  "director": "Gerry",
+  "genre": "COMEDY",
+  "year": 2027,
+  "rating": 4.8
+}
+
+### Delete movie
+DELETE localhost:8080/movies/2
